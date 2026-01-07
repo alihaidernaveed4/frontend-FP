@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Student Dashboard</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Welcome, <span id="studentName"></span></h1>
+
+    <h2>Select Your Favourite Subjects</h2>
+    <form id="subjectsForm"></form>
+
+    <button id="updateSubjectsBtn">Update Subjects</button>
+
+    <h2>Your Info</h2>
+    <form id="updateStudentForm">
+      <input type="text" id="updateName" placeholder="Full Name" required />
+      <input type="email" id="updateEmail" placeholder="Email" required />
+      <input type="password" id="updatePassword" placeholder="Password" required />
+      <button type="submit">Update Info</button>
+    </form>
+
+    <button id="deleteAccountBtn" style="margin-top: 20px;">Delete Account</button>
+
+    <button id="logoutBtn">Logout</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
